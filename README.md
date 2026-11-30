@@ -2,7 +2,7 @@
 
 
 <h2>Description</h2>
-In this lab, we walk through the process of creating an Active Directory environment using two virtual machines in Oracle Virtual Box. We will create one VM as the domain controller with the following installed and configured: AD, RAS/NAT, DHCP, and DNS. The second virtual machine will serve as the internal network that will join to the domain. Using a PowerShell script, we will be adding users to the domain and walk through creating a group, adding members to the group, and delegating permissions.
+In this lab, we walk through the process of creating an Active Directory environment using two virtual machines in Oracle Virtual Box. We will create one VM as the domain controller with the following installed and configured: AD, RAS/NAT, DHCP, and DNS. The second virtual machine will serve as the internal network that will join to the domain. Using a PowerShell script, we will be adding users to the domain and walk through creating a group, adding members to the group, and delegating permissions. Lastly, we will run through the process of resetting a user's passoword.
 <br />
 
 
